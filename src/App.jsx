@@ -1,13 +1,7 @@
-function App() {
-  
+import AppRoutes from "./routes";
 
-  return (
-    <div>
-      <h1 class="text-3xl font-bold underline">
-        Hello world!
-      </h1>
-    </div>
-  )
+function App() {
+  return <AppRoutes />;
 }
 
-export default App
+export default App;
